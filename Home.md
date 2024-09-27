@@ -7,4 +7,4 @@
 任何问题或者是建议在[Issues(问题)](https://github.com/Timothyyyyyy/AuraLightGame/issues) 中进行反馈。
 我会经常查看并及时回复。
 
-QQ交流群：984188364
+交流群：984188364
